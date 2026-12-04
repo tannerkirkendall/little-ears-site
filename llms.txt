@@ -35,6 +35,4 @@
 - Privacy policy: https://little-ears-music.com/privacy/
 - Kiosk phone setup: https://little-ears-music.com/setup/
 - Contact: hello@little-ears-music.com
-- Google Play: in closed testing (invite-only). Ask hello@little-ears-music.com to be added as a tester, then join:
-  - On Android: https://play.google.com/store/apps/details?id=dev.kidkiosk.player
-  - On the web: https://play.google.com/apps/testing/dev.kidkiosk.player
+- Google Play: in closed testing. Join the beta: https://little-ears-music.com/beta/ (join the Google Group little-ears-music-testers, opt in at https://play.google.com/apps/testing/dev.kidkiosk.player, install from https://play.google.com/store/apps/details?id=dev.kidkiosk.player)
