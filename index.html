@@ -3,59 +3,478 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Little Ears: music and stories for little ears</title>
-<meta name="description" content="Turn any Android phone into a simple, safe music and story player for young children. No ads, no accounts, works offline.">
+<title>Little Ears: a free kids' music and story player app for Android</title>
+<meta name="description" content="Little Ears is a free Android app that turns any phone, even an old one, into a simple music, audiobook and sleep-sound player for children from newborn to age 8. No ads, no accounts, works offline, with parental controls.">
+<link rel="canonical" href="https://little-ears-music.com/">
 <link rel="icon" href="/img/mark.svg" type="image/svg+xml">
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Little Ears">
+<meta property="og:title" content="Little Ears: music and stories little ears can play on their own">
+<meta property="og:description" content="Little Ears is a free Android app that turns any phone, even an old one, into a simple music, audiobook and sleep-sound player for children from newborn to age 8. No ads, no accounts, works offline, with parental controls.">
+<meta property="og:url" content="https://little-ears-music.com/">
+<meta property="og:image" content="https://little-ears-music.com/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2459E0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-  .hero { display: grid; gap: 14px; padding: 28px 22px; border-radius: 28px; background: #2459E0; color: #fff; }
-  .hero img.mark { width: 72px; height: 72px; border-radius: 20px; }
-  .hero h1 { font-size: 44px; }
-  .hero p { font-size: 19px; max-width: 34em; }
-  .badge { display: inline-block; padding: 10px 18px; border-radius: 22px; background: #fff; color: #14224A; font-weight: 800; }
-  .shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
-  .shots img { width: 100%; height: auto; border-radius: 16px; display: block; }
-  .features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  @media (max-width: 600px) { .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); } .features { grid-template-columns: 1fr; } .hero h1 { font-size: 36px; } }
+body{margin:0}
+a{color:#2459E0}a:hover{color:#1A47B8}
+img{max-width:100%}
+summary{list-style-position:outside}
+@media (max-width: 640px) {
+  .nav-links{display:none !important}
+  .nav{column-gap:12px !important}
+  .bundle-cover{width:84px !important;height:84px !important}
+  .h1{font-size:42px !important}
+  .h2{font-size:34px !important}
+  .two-col{grid-template-columns:1fr !important}
+  .hero-back{display:none !important}
+  .hero-phones > div{width:240px !important}
+  .pair > div{width:46% !important}
+}
 </style>
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Little Ears",
+  "alternateName": "Little Ears: Kids Music Player",
+  "description": "Little Ears is a free Android app that turns any phone, even an old one, into a simple music, audiobook and sleep-sound player for children from newborn to age 8. No ads, no accounts, works offline, with parental controls.",
+  "operatingSystem": "Android 8.0 or newer",
+  "applicationCategory": "MultimediaApplication",
+  "applicationSubCategory": "Kids music and audiobook player",
+  "url": "https://little-ears-music.com/",
+  "image": "https://little-ears-music.com/img/og.png",
+  "inLanguage": "en",
+  "offers": {
+   "@type": "Offer",
+   "price": "0",
+   "priceCurrency": "USD"
+  },
+  "audience": {
+   "@type": "PeopleAudience",
+   "suggestedMinAge": 0,
+   "suggestedMaxAge": 8
+  },
+  "featureList": [
+   "Three big buttons: Music, Stories and Sounds",
+   "Works offline",
+   "No ads, no accounts, no tracking",
+   "Bedtime timer that locks the app",
+   "Volume limit and even loudness",
+   "Grown-up lock with a times-table question or PIN",
+   "Screen pinning and kiosk mode",
+   "Plays music and audiobooks on the phone and from a Jellyfin server",
+   "Optional song and story bundles, with a free starter bundle"
+  ],
+  "publisher": {
+   "@type": "Organization",
+   "name": "Little Ears",
+   "url": "https://little-ears-music.com/",
+   "email": "hello@little-ears-music.com"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Little Ears",
+  "url": "https://little-ears-music.com/",
+  "logo": "https://little-ears-music.com/img/mark.svg",
+  "email": "hello@little-ears-music.com"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "What is Little Ears?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Little Ears is an Android app that turns a phone into a simple, safe music and story player for children from newborn to age 8. It has three big buttons (Music, Stories and Sounds), works offline, has no ads or accounts, and keeps its settings behind a grown-up lock."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "What's the best app to turn an old Android phone into a kids' music player?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Little Ears is built for exactly that. Install it on any phone running Android 8 or newer, add songs and stories, and turn on screen pinning so the phone stays in the app. For a phone that only ever runs Little Ears, kiosk setup locks it to the app with one QR code."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Is Little Ears safe for toddlers?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes. Little Ears has no ads, no videos, no web browser, no chat and no links out of the app. Children only see the music and stories a grown-up added, the volume can be capped, and settings and purchases sit behind a times-table question or a PIN."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Does Little Ears work offline?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes. Once songs, audiobooks and sounds are on the phone, Little Ears plays them without the internet, including in airplane mode. The internet is only needed to add new things."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Can Little Ears play audiobooks and bedtime stories?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes. The Stories section plays audiobooks chapter by chapter and remembers where each book stopped, so bedtime stories pick up in the right place. A bedtime timer pauses and locks the app when time is up."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Does Little Ears have white noise or sleep sounds?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes. The Sounds section has white, pink and brown noise, fan, rain, ocean, wind, train, heartbeat and night crickets. Each loops seamlessly for naps and bedtime."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Does Little Ears collect data or show ads?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No. Little Ears has no ads, no analytics, no tracking and no accounts. It doesn't collect information about children or parents; settings and listening progress stay on the phone."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Can my child buy things by accident?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No. The Little Ears shop is only in the grown-up area, behind a times-table question or a PIN, and Google Play asks a grown-up to confirm every purchase. Children never see prices."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Can I use my own music and audiobooks?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes. Little Ears plays music and audiobooks already on the phone, and can download albums and audiobooks from your own Jellyfin media server."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "How much does Little Ears cost?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Little Ears is free to download. Song and story bundles from the Little Ears shop are optional one-time purchases, and the Nursery Classics starter bundle is free. There is no subscription."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Is Little Ears available for iPhone?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Not yet. Little Ears is for Android phones and tablets running Android 8 or newer."
+    }
+   }
+  ]
+ }
+]
+</script>
 </head>
 <body>
+<div style="min-height: 100vh; background: #EEF3FF; color: #14224A; font-family: 'Nunito', system-ui, sans-serif; font-weight: 600; font-size: 18px; line-height: 1.5">
+
+<header style="background: #2459E0">
+<nav class="nav" aria-label="Main" style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px">
+<a href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #FFFFFF; margin-right: auto">
+<img src="/img/mark.svg" alt="" width="44" height="44" style="width: 44px; height: 44px; border-radius: 12px">
+<span style="font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 28px; line-height: 1">Little Ears</span>
+</a>
+<div class="nav-links" style="display: flex; flex-wrap: wrap; gap: 4px 22px; font-weight: 800; font-size: 16px">
+<a href="#how" style="color: #FFFFFF; text-decoration: none">How it works</a>
+<a href="#bedtime" style="color: #FFFFFF; text-decoration: none">Bedtime</a>
+<a href="#grownups" style="color: #FFFFFF; text-decoration: none">Grown-ups</a>
+<a href="#shop" style="color: #FFFFFF; text-decoration: none">Songs and stories</a>
+<a href="#kiosk" style="color: #FFFFFF; text-decoration: none">Kiosk phones</a>
+</div>
+<a href="#get" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 24px; background: #FFFFFF; color: #14224A; font-weight: 800; font-size: 16px; text-decoration: none">Get Little Ears</a>
+</nav>
+
+<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 88px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 460px; min-width: 0; color: #FFFFFF; display: flex; flex-direction: column; gap: 22px">
+<p style="margin: 0; display: inline-flex; align-self: flex-start; padding: 6px 14px; border-radius: 16px; background: rgba(255,255,255,0.16); font-weight: 800; font-size: 15px">For little ones from newborn to 8</p>
+<h1 style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 64px; line-height: 1.02" class="h1">Music and stories little ears can play on their own.</h1>
+<p style="margin: 0; font-size: 21px; line-height: 1.5; max-width: 34em; color: #E3EBFF">Little Ears is an Android app that turns any phone, even an old one, into a simple music, audiobook and sleep-sound player for children from newborn to age 8. Kids tap big, bright buttons. Grown-ups choose what's on it, cap the volume and lock it down. No ads, no accounts, and it works offline.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#get" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 28px; border-radius: 28px; background: #FF9A2E; color: #14224A; font-weight: 800; font-size: 18px; text-decoration: none">Coming soon to Google Play</a>
+<a href="#how" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 28px; border-radius: 28px; border: 2px solid rgba(255,255,255,0.7); color: #FFFFFF; font-weight: 800; font-size: 18px; text-decoration: none">See how it works</a>
+</div>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px 24px; font-weight: 800; font-size: 16px">
+<li style="display: flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFD39A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No ads</li>
+<li style="display: flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFD39A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No accounts</li>
+<li style="display: flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFD39A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Works without the internet</li>
+</ul>
+</div>
+<div class="hero-phones" style="flex: 1 1 380px; min-width: 0; display: flex; justify-content: center; align-items: flex-end; gap: 0">
+<div class="hero-back" style="width: 250px; flex: none; padding: 10px; border-radius: 40px; background: #14224A; transform: rotate(-4deg) translateY(16px); margin-right: -34px">
+<img src="/img/screen-music_playing.jpg" alt="A song playing in Little Ears" style="display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 30px">
+</div>
+<div style="width: 280px; flex: none; padding: 10px; border-radius: 42px; background: #14224A; position: relative">
+<img src="/img/screen-home.jpg" alt="Little Ears home screen with Music, Stories and Sounds" style="display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 32px">
+</div>
+</div>
+</section>
+</header>
+
 <main>
-  <section class="hero">
-    <img class="mark" src="/img/mark.svg" alt="" width="72" height="72">
-    <h1>Little Ears</h1>
-    <p>Turn any Android phone into a simple music and story player your children can use on their own.
-       Big, bright buttons for little hands. Grown-ups decide what's on it and how loud it gets.</p>
-    <p><span class="badge">Coming soon to Google Play</span></p>
-  </section>
+<section aria-labelledby="facts" style="background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px; display: flex; flex-direction: column; gap: 24px">
+<h2 id="facts" class="h2" style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 36px; line-height: 1.1">Little Ears at a glance</h2>
+<dl class="two-col" style="margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px">
+<div style="padding: 14px 0; border-top: 2px solid #DCE5FA"><dt style="font-weight: 800">What it is</dt><dd style="margin: 4px 0 0; color: #4A5A85">A kids' music, audiobook and sleep-sound player app with parental controls.</dd></div>
+<div style="padding: 14px 0; border-top: 2px solid #DCE5FA"><dt style="font-weight: 800">Who it's for</dt><dd style="margin: 4px 0 0; color: #4A5A85">Children from newborn to age 8, set up by a parent or caregiver.</dd></div>
+<div style="padding: 14px 0; border-top: 2px solid #DCE5FA"><dt style="font-weight: 800">Devices</dt><dd style="margin: 4px 0 0; color: #4A5A85">Android phones and tablets running Android 8 or newer. Not available for iPhone.</dd></div>
+<div style="padding: 14px 0; border-top: 2px solid #DCE5FA"><dt style="font-weight: 800">Price</dt><dd style="margin: 4px 0 0; color: #4A5A85">Free to download. Optional song and story bundles are one-time purchases; the starter bundle is free. No subscription.</dd></div>
+<div style="padding: 14px 0; border-top: 2px solid #DCE5FA"><dt style="font-weight: 800">Works offline</dt><dd style="margin: 4px 0 0; color: #4A5A85">Yes. Everything plays in airplane mode once it's on the phone.</dd></div>
+<div style="padding: 14px 0; border-top: 2px solid #DCE5FA"><dt style="font-weight: 800">Where the audio comes from</dt><dd style="margin: 4px 0 0; color: #4A5A85">Music and audiobooks on the phone, your own Jellyfin server, and bundles from the Little Ears shop.</dd></div>
+<div style="padding: 14px 0; border-top: 2px solid #DCE5FA"><dt style="font-weight: 800">Parental controls</dt><dd style="margin: 4px 0 0; color: #4A5A85">Volume limit, bedtime timer, app lock, screen pinning, kiosk mode, and settings behind a times-table question or PIN.</dd></div>
+<div style="padding: 14px 0; border-top: 2px solid #DCE5FA"><dt style="font-weight: 800">Privacy</dt><dd style="margin: 4px 0 0; color: #4A5A85">No ads, no accounts, no analytics. It collects no information about children or parents.</dd></div>
+</dl>
+</div>
+</section>
 
-  <section class="shots" aria-label="Screens from the app">
-    <img src="/img/01-home.jpg" alt="Home screen with Music, Stories and Sounds" width="480" height="853">
-    <img src="/img/02-music.jpg" alt="A song playing" width="480" height="853">
-    <img src="/img/03-stories.jpg" alt="A story's chapters" width="480" height="853">
-    <img src="/img/05-bedtime.jpg" alt="The bedtime timer" width="480" height="853">
-  </section>
+<section id="how" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px 40px; display: flex; flex-direction: column; gap: 40px">
+<div style="max-width: 760px; display: flex; flex-direction: column; gap: 12px">
+<h2 class="h2" style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 48px; line-height: 1.05">A kids' music and story player with three big buttons.</h2>
+<p style="margin: 0; font-size: 20px; color: #4A5A85">The Little Ears home screen has just three choices: Music, Stories and Sounds. There are no videos, no web browser, no app store and no ads, so there's nothing for a toddler to wander into. Children choose what to hear on their own.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<article style="flex: 1 1 300px; min-width: 0; border-radius: 28px; background: #2459E0; color: #FFFFFF; padding: 28px 28px 0; display: flex; flex-direction: column; gap: 10px; overflow: hidden">
+<h3 style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 32px">Music</h3>
+<p style="margin: 0; color: #E3EBFF">Big album covers. Albums play on by themselves, and "Again" repeats a favorite song.</p>
+<img src="/img/screen-music_playing.jpg" alt="Now playing screen" style="display: block; width: 72%; align-self: center; margin-top: 16px; aspect-ratio: 9 / 11; object-fit: cover; object-position: top; border-radius: 26px 26px 0 0; border: 8px solid #14224A; border-bottom: 0">
+</article>
+<article style="flex: 1 1 300px; min-width: 0; border-radius: 28px; background: #FF9A2E; color: #14224A; padding: 28px 28px 0; display: flex; flex-direction: column; gap: 10px; overflow: hidden">
+<h3 style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 32px">Stories</h3>
+<p style="margin: 0">Every book remembers its chapter and place, so bedtime stories pick up right where they stopped.</p>
+<img src="/img/screen-book.jpg" alt="A story's chapter list" style="display: block; width: 72%; align-self: center; margin-top: 16px; aspect-ratio: 9 / 11; object-fit: cover; object-position: top; border-radius: 26px 26px 0 0; border: 8px solid #14224A; border-bottom: 0">
+</article>
+<article style="flex: 1 1 300px; min-width: 0; border-radius: 28px; background: #3B2F8F; color: #FFFFFF; padding: 28px 28px 0; display: flex; flex-direction: column; gap: 10px; overflow: hidden">
+<h3 style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 32px">Sounds</h3>
+<p style="margin: 0; color: #DCD7FF">White noise, rain, ocean, fan, train, heartbeat and more, looping softly for naps and bedtime.</p>
+<img src="/img/screen-sounds.jpg" alt="The calming sounds screen" style="display: block; width: 72%; align-self: center; margin-top: 16px; aspect-ratio: 9 / 11; object-fit: cover; object-position: top; border-radius: 26px 26px 0 0; border: 8px solid #14224A; border-bottom: 0">
+</article>
+</div>
+</section>
 
-  <section class="features">
-    <div class="card"><h3>Made for little hands</h3><p>Music, Stories and Sounds on the home screen, big covers, no menus to get lost in.</p></div>
-    <div class="card"><h3>Stories that remember</h3><p>Every book picks up at the right chapter and place, so bedtime stories carry on where they stopped.</p></div>
-    <div class="card"><h3>Bedtime and locking</h3><p>A bedtime timer that pauses and locks the app, a one-tap lock, and screen pinning that keeps the phone in Little Ears.</p></div>
-    <div class="card"><h3>Grown-up controls</h3><p>Volume limits, even loudness, light or dark mode, all behind a times-table question or a PIN.</p></div>
-    <div class="card"><h3>Works offline</h3><p>Everything plays without the internet: the car, the plane and grandma's house are covered.</p></div>
-    <div class="card"><h3>Songs and stories</h3><p>Add your own music, your Jellyfin server, or bundles from the Little Ears shop, starting with a free one.</p></div>
-  </section>
+<section id="bedtime" style="margin-top: 72px; background: #0E1530; color: #EEF3FF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div class="pair" style="flex: 1 1 380px; min-width: 0; display: flex; justify-content: center; gap: 20px">
+<div style="width: 230px; flex: none; padding: 9px; border-radius: 38px; background: #2C3A66">
+<img src="/img/screen-home-dark.jpg" alt="Little Ears home screen in dark mode" style="display: block; width: 100%; aspect-ratio: 9 / 18; object-fit: cover; object-position: top; border-radius: 30px">
+</div>
+<div style="width: 230px; flex: none; padding: 9px; border-radius: 38px; background: #2C3A66; margin-top: 64px">
+<img src="/img/screen-bedtime.jpg" alt="The bedtime timer with 15, 30 and 60 minutes" style="display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 30px">
+</div>
+</div>
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<h2 class="h2" style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 48px; line-height: 1.05">Bedtime stories and sleep sounds, with a timer that locks the app.</h2>
+<p style="margin: 0; font-size: 20px; color: #A9B7DD">Little Ears is made for winding down: calming sounds that loop all night, stories that remember their place, and a bedtime timer that ends the listening without a fight over the phone.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 18px">
+<li style="display: flex; gap: 16px; align-items: flex-start">
+<span style="flex: none; width: 48px; height: 48px; border-radius: 14px; background: #1A2446; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFD39A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2"/><path d="M9 2h6"/></svg></span>
+<span><strong style="display: block; font-weight: 800; font-size: 19px; color: #FFFFFF">A bedtime timer</strong>15, 30 or 60 minutes. When time is up, the music pauses and the app locks until a grown-up unlocks it.</span>
+</li>
+<li style="display: flex; gap: 16px; align-items: flex-start">
+<span style="flex: none; width: 48px; height: 48px; border-radius: 14px; background: #1A2446; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFD39A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></span>
+<span><strong style="display: block; font-weight: 800; font-size: 19px; color: #FFFFFF">Dark at night, by itself</strong>Light, dark, follow the phone, or turn dark from 7 pm to 7 am on its own.</span>
+</li>
+<li style="display: flex; gap: 16px; align-items: flex-start">
+<span style="flex: none; width: 48px; height: 48px; border-radius: 14px; background: #1A2446; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFD39A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>
+<span><strong style="display: block; font-weight: 800; font-size: 19px; color: #FFFFFF">One-tap lock</strong>Lock the whole app while it keeps playing, so little fingers can't change anything.</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
 
-  <section class="card">
-    <h2>No ads. No accounts. No tracking.</h2>
-    <p>Little Ears doesn't collect information about you or your children. Read the <a href="/privacy/">privacy policy</a>.</p>
-  </section>
+<section id="grownups" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 56px">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h2 class="h2" style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 48px; line-height: 1.05">Parental controls that stay out of a child's reach.</h2>
+<p style="margin: 0; font-size: 20px; color: #4A5A85">Every Little Ears setting sits behind a times-table question or a PIN. Parents decide what's on the phone, how loud it can get and whether the child can leave the app.</p>
+</div>
+<div class="two-col" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<div style="border-radius: 22px; background: #FFFFFF; padding: 20px; display: flex; flex-direction: column; gap: 6px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2459E0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M17 9a4 4 0 0 1 0 6"/></svg>
+<strong style="font-weight: 800">A volume limit</strong><span style="color: #4A5A85; font-size: 16px">Set the loudest the app can ever play.</span>
+</div>
+<div style="border-radius: 22px; background: #FFFFFF; padding: 20px; display: flex; flex-direction: column; gap: 6px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2459E0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h3l2-5 3 10 3-13 3 15 2-7h2"/></svg>
+<strong style="font-weight: 800">Even out volume</strong><span style="color: #4A5A85; font-size: 16px">Every song and story plays at about the same loudness.</span>
+</div>
+<div style="border-radius: 22px; background: #FFFFFF; padding: 20px; display: flex; flex-direction: column; gap: 6px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2459E0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6l-1 6 4 3v2H6v-2l4-3-1-6z"/><path d="M12 14v7"/></svg>
+<strong style="font-weight: 800">Stays in Little Ears</strong><span style="color: #4A5A85; font-size: 16px">Screen pinning keeps the phone in the app every time it opens.</span>
+</div>
+<div style="border-radius: 22px; background: #FFFFFF; padding: 20px; display: flex; flex-direction: column; gap: 6px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2459E0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+<strong style="font-weight: 800">Choose what they see</strong><span style="color: #4A5A85; font-size: 16px">Show or hide Music, Stories and Sounds.</span>
+</div>
+<div style="border-radius: 22px; background: #FFFFFF; padding: 20px; display: flex; flex-direction: column; gap: 6px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2459E0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M11 18h2"/></svg>
+<strong style="font-weight: 800">Your own music</strong><span style="color: #4A5A85; font-size: 16px">Songs and audiobooks already on the phone.</span>
+</div>
+<div style="border-radius: 22px; background: #FFFFFF; padding: 20px; display: flex; flex-direction: column; gap: 6px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2459E0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v6H4z"/><path d="M4 13h16v6H4z"/><path d="M8 8h.01"/><path d="M8 16h.01"/></svg>
+<strong style="font-weight: 800">Your media server</strong><span style="color: #4A5A85; font-size: 16px">Pull albums and audiobooks from your own Jellyfin server.</span>
+</div>
+</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; justify-content: center; gap: 16px">
+<div style="width: 240px; flex: none; padding: 9px; border-radius: 38px; background: #14224A">
+<img src="/img/screen-settings_limits.jpg" alt="Grown-up settings with the volume limit" style="display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 30px">
+</div>
+</div>
+</section>
 
-  <footer>
-    <a href="/privacy/">Privacy policy</a>
-    <a href="/setup/">Kiosk phone setup</a>
-    <a href="mailto:hello@little-ears-music.com">hello@little-ears-music.com</a>
-  </footer>
+<section id="shop" style="background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<h2 class="h2" style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 48px; line-height: 1.05">Original songs and stories for toddlers and young kids.</h2>
+<p style="margin: 0; font-size: 20px; color: #4A5A85">The Little Ears shop sells bundles of gentle, original songs and stories, starting with Nursery Classics, which is free. Every track has a 30-second sample you can play before you get it.</p>
+<div style="display: flex; gap: 20px; align-items: center; padding: 18px; border-radius: 24px; background: #EEF3FF">
+<img class="bundle-cover" src="/img/art-nursery-classics.jpg" alt="Nursery Classics cover" style="width: 120px; height: 120px; flex: none; border-radius: 20px; object-fit: cover">
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<strong style="font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 26px; line-height: 1.1">Nursery Classics</strong>
+<span style="color: #4A5A85; font-size: 16px">3 songs and a story · Free</span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<img src="/img/art-twinkle.jpg" alt="Twinkle, Twinkle, Little Star" style="width: 48px; height: 48px; border-radius: 12px">
+<img src="/img/art-itsy-bitsy-spider.jpg" alt="The Itsy Bitsy Spider" style="width: 48px; height: 48px; border-radius: 12px">
+<img src="/img/art-humpty.jpg" alt="Humpty Learns to Try" style="width: 48px; height: 48px; border-radius: 12px">
+<img src="/img/art-three-little-pigs.jpg" alt="The Three Little Pigs" style="width: 48px; height: 48px; border-radius: 12px">
+</div>
+</div>
+</div>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px">
+<li>Bought once, yours on every phone signed in to the same Google account.</li>
+<li>The shop lives in the grown-up area. Children never see prices or buttons to buy.</li>
+<li>Downloads play offline, like everything else in Little Ears.</li>
+</ul>
+<p style="margin: 0; font-weight: 800; color: #2459E0">More songs and stories are coming soon.</p>
+</div>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; justify-content: center">
+<div style="width: 270px; flex: none; padding: 10px; border-radius: 40px; background: #14224A">
+<img src="/img/screen-shop-sheet.jpg" alt="A bundle's page with a sample button for every track" style="display: block; width: 100%; aspect-ratio: 9 / 19; object-fit: cover; object-position: bottom; border-radius: 30px">
+</div>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="fit" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px 0; display: flex; flex-direction: column; gap: 24px">
+<h2 id="fit" class="h2" style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 44px; line-height: 1.05">Little Ears is a good fit if you want…</h2>
+<ul class="two-col" style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<li style="border-radius: 22px; background: #FFFFFF; padding: 20px"><strong style="display: block; font-weight: 800">A toddler music player without YouTube or ads</strong><span style="color: #4A5A85; font-size: 16px">Only the songs and stories you put on it, with nothing to click away to.</span></li>
+<li style="border-radius: 22px; background: #FFFFFF; padding: 20px"><strong style="display: block; font-weight: 800">Bedtime stories and white noise on an old phone</strong><span style="color: #4A5A85; font-size: 16px">Sleep sounds that loop, stories that resume, and a timer that locks the app.</span></li>
+<li style="border-radius: 22px; background: #FFFFFF; padding: 20px"><strong style="display: block; font-weight: 800">Audiobooks for car trips, offline</strong><span style="color: #4A5A85; font-size: 16px">Everything plays without signal: the car, the plane and grandma's house are covered.</span></li>
+<li style="border-radius: 22px; background: #FFFFFF; padding: 20px"><strong style="display: block; font-weight: 800">A kids' audio player without buying a device</strong><span style="color: #4A5A85; font-size: 16px">Use a phone you already have instead of a speaker and cards.</span></li>
+<li style="border-radius: 22px; background: #FFFFFF; padding: 20px"><strong style="display: block; font-weight: 800">A player for your own music library</strong><span style="color: #4A5A85; font-size: 16px">Your own MP3s and audiobooks, or a Jellyfin media server at home.</span></li>
+<li style="border-radius: 22px; background: #FFFFFF; padding: 20px"><strong style="display: block; font-weight: 800">A private app for young children</strong><span style="color: #4A5A85; font-size: 16px">No ads, no accounts, no tracking, and purchases only behind a grown-up lock.</span></li>
+</ul>
+</section>
+
+<section id="kiosk" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 32px">
+<div style="max-width: 760px; display: flex; flex-direction: column; gap: 12px">
+<h2 class="h2" style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 48px; line-height: 1.05">Turn an old Android phone into a kids' music player.</h2>
+<p style="margin: 0; font-size: 20px; color: #4A5A85">You don't need to buy a separate kids' audio player. Little Ears kiosk setup turns a spare Android phone into a dedicated player that only runs Little Ears: no home screen, no other apps, and it starts straight into the music when it's switched on. Kiosk setup uses the version of Little Ears from our website.</p>
+</div>
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 16px">
+<li style="flex: 1 1 240px; min-width: 0; border-radius: 24px; background: #FFFFFF; padding: 22px; display: flex; flex-direction: column; gap: 8px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #2459E0; color: #FFFFFF; font-weight: 800; display: flex; align-items: center; justify-content: center">1</span><strong style="font-weight: 800">Reset the phone</strong><span style="color: #4A5A85; font-size: 16px">A phone you don't need any more, wiped back to its welcome screen.</span></li>
+<li style="flex: 1 1 240px; min-width: 0; border-radius: 24px; background: #FFFFFF; padding: 22px; display: flex; flex-direction: column; gap: 8px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #2459E0; color: #FFFFFF; font-weight: 800; display: flex; align-items: center; justify-content: center">2</span><strong style="font-weight: 800">Scan one QR code</strong><span style="color: #4A5A85; font-size: 16px">Tap the welcome screen six times and scan the code on our setup page.</span></li>
+<li style="flex: 1 1 240px; min-width: 0; border-radius: 24px; background: #FFFFFF; padding: 22px; display: flex; flex-direction: column; gap: 8px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #2459E0; color: #FFFFFF; font-weight: 800; display: flex; align-items: center; justify-content: center">3</span><strong style="font-weight: 800">Hand it over</strong><span style="color: #4A5A85; font-size: 16px">It installs Little Ears and locks itself to it. Grown-ups can still get in.</span></li>
+</ol>
+<a href="/setup/" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 26px; background: #14224A; color: #FFFFFF; font-weight: 800; text-decoration: none">Kiosk setup guide</a>
+</section>
+
+<section style="background: #D9F0E4; color: #0F5A3A">
+<div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 24px 48px">
+<h2 class="h2" style="margin: 0; flex: 1 1 380px; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 44px; line-height: 1.05">No ads. No accounts. No tracking.</h2>
+<p style="margin: 0; flex: 1 1 420px; font-size: 19px">Little Ears doesn't collect information about you or your children. What you set up stays on the phone. <a href="/privacy/" style="color: #0F5A3A; font-weight: 800">Read the privacy policy</a></p>
+</div>
+</section>
+
+<section aria-labelledby="faq" style="max-width: 900px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 16px">
+<h2 id="faq" class="h2" style="margin: 0 0 8px; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 44px; line-height: 1.05">Questions parents ask about Little Ears</h2>
+<details open style="border-radius: 20px; background: #FFFFFF; padding: 18px 22px">
+<summary style="font-weight: 800; font-size: 19px; cursor: pointer">What is Little Ears?</summary>
+<p style="margin: 10px 0 0; color: #4A5A85">Little Ears is an Android app that turns a phone into a simple, safe music and story player for children from newborn to age 8. It has three big buttons (Music, Stories and Sounds), works offline, has no ads or accounts, and keeps its settings behind a grown-up lock.</p>
+</details>
+<details style="border-radius: 20px; background: #FFFFFF; padding: 18px 22px">
+<summary style="font-weight: 800; font-size: 19px; cursor: pointer">What's the best app to turn an old Android phone into a kids' music player?</summary>
+<p style="margin: 10px 0 0; color: #4A5A85">Little Ears is built for exactly that. Install it on any phone running Android 8 or newer, add songs and stories, and turn on screen pinning so the phone stays in the app. For a phone that only ever runs Little Ears, kiosk setup locks it to the app with one QR code.</p>
+</details>
+<details style="border-radius: 20px; background: #FFFFFF; padding: 18px 22px">
+<summary style="font-weight: 800; font-size: 19px; cursor: pointer">Is Little Ears safe for toddlers?</summary>
+<p style="margin: 10px 0 0; color: #4A5A85">Yes. Little Ears has no ads, no videos, no web browser, no chat and no links out of the app. Children only see the music and stories a grown-up added, the volume can be capped, and settings and purchases sit behind a times-table question or a PIN.</p>
+</details>
+<details style="border-radius: 20px; background: #FFFFFF; padding: 18px 22px">
+<summary style="font-weight: 800; font-size: 19px; cursor: pointer">Does Little Ears work offline?</summary>
+<p style="margin: 10px 0 0; color: #4A5A85">Yes. Once songs, audiobooks and sounds are on the phone, Little Ears plays them without the internet, including in airplane mode. The internet is only needed to add new things.</p>
+</details>
+<details style="border-radius: 20px; background: #FFFFFF; padding: 18px 22px">
+<summary style="font-weight: 800; font-size: 19px; cursor: pointer">Can Little Ears play audiobooks and bedtime stories?</summary>
+<p style="margin: 10px 0 0; color: #4A5A85">Yes. The Stories section plays audiobooks chapter by chapter and remembers where each book stopped, so bedtime stories pick up in the right place. A bedtime timer pauses and locks the app when time is up.</p>
+</details>
+<details style="border-radius: 20px; background: #FFFFFF; padding: 18px 22px">
+<summary style="font-weight: 800; font-size: 19px; cursor: pointer">Does Little Ears have white noise or sleep sounds?</summary>
+<p style="margin: 10px 0 0; color: #4A5A85">Yes. The Sounds section has white, pink and brown noise, fan, rain, ocean, wind, train, heartbeat and night crickets. Each loops seamlessly for naps and bedtime.</p>
+</details>
+<details style="border-radius: 20px; background: #FFFFFF; padding: 18px 22px">
+<summary style="font-weight: 800; font-size: 19px; cursor: pointer">Does Little Ears collect data or show ads?</summary>
+<p style="margin: 10px 0 0; color: #4A5A85">No. Little Ears has no ads, no analytics, no tracking and no accounts. It doesn't collect information about children or parents; settings and listening progress stay on the phone.</p>
+</details>
+<details style="border-radius: 20px; background: #FFFFFF; padding: 18px 22px">
+<summary style="font-weight: 800; font-size: 19px; cursor: pointer">Can my child buy things by accident?</summary>
+<p style="margin: 10px 0 0; color: #4A5A85">No. The Little Ears shop is only in the grown-up area, behind a times-table question or a PIN, and Google Play asks a grown-up to confirm every purchase. Children never see prices.</p>
+</details>
+<details style="border-radius: 20px; background: #FFFFFF; padding: 18px 22px">
+<summary style="font-weight: 800; font-size: 19px; cursor: pointer">Can I use my own music and audiobooks?</summary>
+<p style="margin: 10px 0 0; color: #4A5A85">Yes. Little Ears plays music and audiobooks already on the phone, and can download albums and audiobooks from your own Jellyfin media server.</p>
+</details>
+<details style="border-radius: 20px; background: #FFFFFF; padding: 18px 22px">
+<summary style="font-weight: 800; font-size: 19px; cursor: pointer">How much does Little Ears cost?</summary>
+<p style="margin: 10px 0 0; color: #4A5A85">Little Ears is free to download. Song and story bundles from the Little Ears shop are optional one-time purchases, and the Nursery Classics starter bundle is free. There is no subscription.</p>
+</details>
+<details style="border-radius: 20px; background: #FFFFFF; padding: 18px 22px">
+<summary style="font-weight: 800; font-size: 19px; cursor: pointer">Is Little Ears available for iPhone?</summary>
+<p style="margin: 10px 0 0; color: #4A5A85">Not yet. Little Ears is for Android phones and tablets running Android 8 or newer.</p>
+</details>
+</section>
 </main>
+
+<section id="get" style="background: #FF9A2E; color: #14224A">
+<div style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 24px 48px">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<h2 class="h2" style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 48px; line-height: 1.05">Coming soon to Google Play</h2>
+<p style="margin: 0; font-size: 20px">Questions in the meantime? Write to <a href="mailto:hello@little-ears-music.com" style="color: #14224A; font-weight: 800">hello@little-ears-music.com</a>.</p>
+</div>
+<a href="#top" aria-label="Little Ears is coming soon on Google Play" style="display: inline-flex; align-items: center; gap: 12px; min-height: 64px; padding: 0 26px; border-radius: 16px; background: #14224A; color: #FFFFFF; text-decoration: none">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24"><path d="M4 2.5l11 9.5-11 9.5z" fill="#FFFFFF"/></svg>
+<span style="display: flex; flex-direction: column; line-height: 1.15"><span style="font-size: 13px">Coming soon on</span><span style="font-weight: 800; font-size: 20px">Google Play</span></span>
+</a>
+</div>
+</section>
+
+<footer style="background: #14224A; color: #C9D5F5">
+<div style="max-width: 1200px; margin: 0 auto; padding: 40px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; font-size: 16px">
+<span style="display: flex; align-items: center; gap: 10px; margin-right: auto; color: #FFFFFF; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 22px"><img src="/img/mark.svg" alt="" width="32" height="32" style="width: 32px; height: 32px; border-radius: 9px">Little Ears</span>
+<a href="/privacy/" style="color: #FFFFFF; font-weight: 800">Privacy policy</a>
+<a href="/setup/" style="color: #FFFFFF; font-weight: 800">Kiosk setup</a>
+<a href="mailto:hello@little-ears-music.com" style="color: #FFFFFF; font-weight: 800">hello@little-ears-music.com</a>
+<span>© 2026 Little Ears</span>
+</div>
+</footer>
+</div>
 </body>
 </html>

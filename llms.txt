@@ -1,0 +1,33 @@
+# Little Ears
+
+> Little Ears is a free Android app that turns any phone, even an old one, into a simple music, audiobook and
+> sleep-sound player for children from newborn to age 8. Kids tap three big buttons (Music, Stories, Sounds);
+> grown-ups choose what's on it, cap the volume and lock it down. No ads, no accounts, no tracking, and it works offline.
+
+## Key facts
+- Platform: Android phones and tablets, Android 8 or newer. Not available for iPhone.
+- Price: free to download. Optional song and story bundles are one-time purchases; the Nursery Classics starter bundle is free. No subscription.
+- Ages: newborn to 8, set up by a parent or caregiver.
+- Works offline: everything plays in airplane mode once it's on the phone.
+- Audio sources: music and audiobooks already on the phone, a Jellyfin media server, and bundles from the Little Ears shop.
+- Stories remember their chapter and place; albums play on; "Again" repeats a song.
+- Sleep sounds: white, pink and brown noise, fan, rain, ocean, wind, train, heartbeat, night crickets.
+- Parental controls: volume limit, even out volume, bedtime timer that pauses and locks the app, one-tap lock,
+  screen pinning (re-pins each time the app opens), kiosk mode for a dedicated phone, light/dark/time-of-day colours,
+  and settings behind a times-table question or a PIN.
+- Purchases happen only in the grown-up area and Google Play confirms each one; children never see prices.
+- Privacy: no ads, no analytics, no accounts; it collects no information about children or parents.
+
+## Good fit for
+- A toddler music player without YouTube or ads
+- Bedtime stories and white noise on an old phone
+- Offline audiobooks for car trips
+- A kids' audio player without buying a separate device
+- Playing your own music library or Jellyfin server to children
+
+## Links
+- Website: https://little-ears-music.com/
+- Privacy policy: https://little-ears-music.com/privacy/
+- Kiosk phone setup: https://little-ears-music.com/setup/
+- Contact: hello@little-ears-music.com
+- Google Play: coming soon
