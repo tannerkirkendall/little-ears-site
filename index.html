@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Little Ears: music and stories for little ears</title>
+<meta name="description" content="Turn any Android phone into a simple, safe music and story player for young children. No ads, no accounts, works offline.">
+<link rel="icon" href="/img/mark.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<style>
+  .hero { display: grid; gap: 14px; padding: 28px 22px; border-radius: 28px; background: #2459E0; color: #fff; }
+  .hero img.mark { width: 72px; height: 72px; border-radius: 20px; }
+  .hero h1 { font-size: 44px; }
+  .hero p { font-size: 19px; max-width: 34em; }
+  .badge { display: inline-block; padding: 10px 18px; border-radius: 22px; background: #fff; color: #14224A; font-weight: 800; }
+  .shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+  .shots img { width: 100%; height: auto; border-radius: 16px; display: block; }
+  .features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  @media (max-width: 600px) { .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); } .features { grid-template-columns: 1fr; } .hero h1 { font-size: 36px; } }
+</style>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <img class="mark" src="/img/mark.svg" alt="" width="72" height="72">
+    <h1>Little Ears</h1>
+    <p>Turn any Android phone into a simple music and story player your children can use on their own.
+       Big, bright buttons for little hands. Grown-ups decide what's on it and how loud it gets.</p>
+    <p><span class="badge">Coming soon to Google Play</span></p>
+  </section>
+
+  <section class="shots" aria-label="Screens from the app">
+    <img src="/img/01-home.jpg" alt="Home screen with Music, Stories and Sounds" width="480" height="853">
+    <img src="/img/02-music.jpg" alt="A song playing" width="480" height="853">
+    <img src="/img/03-stories.jpg" alt="A story's chapters" width="480" height="853">
+    <img src="/img/05-bedtime.jpg" alt="The bedtime timer" width="480" height="853">
+  </section>
+
+  <section class="features">
+    <div class="card"><h3>Made for little hands</h3><p>Music, Stories and Sounds on the home screen, big covers, no menus to get lost in.</p></div>
+    <div class="card"><h3>Stories that remember</h3><p>Every book picks up at the right chapter and place, so bedtime stories carry on where they stopped.</p></div>
+    <div class="card"><h3>Bedtime and locking</h3><p>A bedtime timer that pauses and locks the app, a one-tap lock, and screen pinning that keeps the phone in Little Ears.</p></div>
+    <div class="card"><h3>Grown-up controls</h3><p>Volume limits, even loudness, light or dark mode, all behind a times-table question or a PIN.</p></div>
+    <div class="card"><h3>Works offline</h3><p>Everything plays without the internet: the car, the plane and grandma's house are covered.</p></div>
+    <div class="card"><h3>Songs and stories</h3><p>Add your own music, your Jellyfin server, or bundles from the Little Ears shop, starting with a free one.</p></div>
+  </section>
+
+  <section class="card">
+    <h2>No ads. No accounts. No tracking.</h2>
+    <p>Little Ears doesn't collect information about you or your children. Read the <a href="/privacy/">privacy policy</a>.</p>
+  </section>
+
+  <footer>
+    <a href="/privacy/">Privacy policy</a>
+    <a href="/setup/">Kiosk phone setup</a>
+    <a href="mailto:hello@little-ears-music.com">hello@little-ears-music.com</a>
+  </footer>
+</main>
+</body>
+</html>

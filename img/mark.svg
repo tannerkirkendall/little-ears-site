@@ -1,0 +1,14 @@
+<!-- Little Ears "Bunny Play" mark on brand blue: same geometry as res/drawable/ic_launcher_foreground.xml (108 viewport). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 14 80 80">
+  <rect x="0" y="0" width="108" height="108" fill="#2459E0"/>
+  <g transform="translate(19.44 19.44) scale(0.72)">
+    <path fill="#FFFFFF" d="M35,10a8,8 0 0,1 8,8v28a8,8 0 0,1 -16,0V18a8,8 0 0,1 8,-8z"/>
+    <path fill="#FF9A2E" d="M35,17a3,3 0 0,1 3,3v18a3,3 0 0,1 -6,0V20a3,3 0 0,1 3,-3z"/>
+    <g transform="rotate(16 61 50)">
+      <path fill="#FFFFFF" d="M61,10a8,8 0 0,1 8,8v28a8,8 0 0,1 -16,0V18a8,8 0 0,1 8,-8z"/>
+      <path fill="#FF9A2E" d="M61,17a3,3 0 0,1 3,3v18a3,3 0 0,1 -6,0V20a3,3 0 0,1 3,-3z"/>
+    </g>
+    <path fill="#FFFFFF" d="M22,60a26,26 0 1,0 52,0a26,26 0 1,0 -52,0z"/>
+    <path fill="#2459E0" stroke="#2459E0" stroke-width="4" stroke-linejoin="round" d="M42,49v22l19,-11z"/>
+  </g>
+</svg>
