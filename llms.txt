@@ -25,6 +25,11 @@
 - A kids' audio player without buying a separate device
 - Playing your own music library or Jellyfin server to children
 
+## Compared with a Yoto player
+- Little Ears is an app, not a device: it runs on an Android phone you already have, so there's no player to buy (Yoto Player 4th Gen $149.99, Yoto Mini $109.99, US list, Dec 2026).
+- It plays music and audiobooks already on the phone or from Jellyfin; with Yoto your own audio goes on Make Your Own cards ($3.99 each).
+- No cards to collect or lose, and no account needed.
+
 ## Links
 - Website: https://little-ears-music.com/
 - Privacy policy: https://little-ears-music.com/privacy/

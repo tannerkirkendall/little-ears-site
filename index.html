@@ -23,6 +23,8 @@ body{margin:0}
 a{color:#2459E0}a:hover{color:#1A47B8}
 img{max-width:100%}
 summary{list-style-position:outside}
+.vs-label{display:none;font-weight:800;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.vs-row p:nth-child(2) .vs-label{color:#2459E0}
 @media (max-width: 640px) {
   .nav-links{display:none !important}
   .nav{column-gap:12px !important;padding:12px 16px !important;flex-wrap:nowrap !important}
@@ -51,6 +53,12 @@ summary{list-style-position:outside}
   .hero-checks{order:5;justify-content:center;gap:8px 16px !important;font-size:14px !important;color:#FFFFFF}
   .hero-lede{order:6;margin-top:20px !important;font-size:18px !important;color:#E3EBFF}
   .pair > div{width:46% !important}
+  .vs-head{display:none !important}
+  .vs-row{grid-template-columns:1fr 1fr !important;gap:8px 16px !important}
+  .vs-row h3{grid-column:1 / -1}
+  .vs-row p{flex-direction:column;gap:4px !important;font-size:16px}
+  .vs-row p svg{display:none}
+  .vs-label{display:block !important}
 }
 </style>
 <script type="application/ld+json">
@@ -121,6 +129,14 @@ summary{list-style-position:outside}
     "acceptedAnswer": {
      "@type": "Answer",
      "text": "Little Ears is built for exactly that. Install it on any phone running Android 8 or newer, add songs and stories, and turn on screen pinning so the phone stays in the app. For a phone that only ever runs Little Ears, kiosk setup locks it to the app with one QR code."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "How is Little Ears different from a Yoto player?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Little Ears is an app, not a device. It runs on an Android phone you already have, so there's no player to buy, and it plays the music and audiobooks already on the phone or from a Jellyfin server without making cards. The app is free, needs no account, and comes with a free starter bundle of songs and stories."
     }
    },
    {
@@ -405,6 +421,36 @@ summary{list-style-position:outside}
 </ul>
 </section>
 
+<section id="yoto" aria-labelledby="vs" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px 0; display: flex; flex-direction: column; gap: 24px">
+<div style="max-width: 760px; display: flex; flex-direction: column; gap: 12px">
+<h2 id="vs" class="h2" style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 44px; line-height: 1.05">Little Ears or a Yoto player?</h2>
+<p style="margin: 0; font-size: 20px; color: #4A5A85">Little Ears is an app, not a gadget. It turns a phone you already own into a kids' music and story player, so there's no player to buy and no cards to collect.</p>
+</div>
+<div style="border-radius: 28px; background: #FFFFFF; padding: 8px 28px 8px">
+<div class="vs-head" style="display: grid; grid-template-columns: 1fr 1.4fr 1.4fr; gap: 0 24px; padding: 18px 0 14px; font-weight: 800">
+<span></span><span style="display: flex; align-items: center; gap: 8px; color: #2459E0"><img src="/img/mark.svg" alt="" width="28" height="28" style="width: 28px; height: 28px; border-radius: 8px">Little Ears</span><span style="color: #4A5A85">Yoto</span>
+</div>
+<div class="vs-row" style="display: grid; grid-template-columns: 1fr 1.4fr 1.4fr; gap: 0 24px; padding: 20px 0; border-top: 2px solid #DCE5FA">
+<h3 style="margin: 0; font-weight: 800; font-size: 18px; line-height: 1.3">What you need to start</h3>
+<p style="margin: 0; display: flex; gap: 10px; color: #14224A"><span class="vs-label">Little Ears</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F5A3A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>An Android phone you already have. The app is free, and so is the starter bundle of songs and stories.</span></p>
+<p style="margin: 0; color: #4A5A85"><span class="vs-label">Yoto</span>A Yoto Player ($149.99) or Yoto Mini ($109.99), plus cards for what you want to hear.</p>
+</div><div class="vs-row" style="display: grid; grid-template-columns: 1fr 1.4fr 1.4fr; gap: 0 24px; padding: 20px 0; border-top: 2px solid #DCE5FA">
+<h3 style="margin: 0; font-weight: 800; font-size: 18px; line-height: 1.3">Your own music and audiobooks</h3>
+<p style="margin: 0; display: flex; gap: 10px; color: #14224A"><span class="vs-label">Little Ears</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F5A3A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Plays what's already on the phone, or from your own Jellyfin server. Nothing to buy, no cards to make.</span></p>
+<p style="margin: 0; color: #4A5A85"><span class="vs-label">Yoto</span>Uploaded to Make Your Own cards, $3.99 each, up to 100 tracks per card.</p>
+</div><div class="vs-row" style="display: grid; grid-template-columns: 1fr 1.4fr 1.4fr; gap: 0 24px; padding: 20px 0; border-top: 2px solid #DCE5FA">
+<h3 style="margin: 0; font-weight: 800; font-size: 18px; line-height: 1.3">Where everything lives</h3>
+<p style="margin: 0; display: flex; gap: 10px; color: #14224A"><span class="vs-label">Little Ears</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F5A3A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>All on the phone, on one screen. Nothing to lose under the sofa.</span></p>
+<p style="margin: 0; color: #4A5A85"><span class="vs-label">Yoto</span>Each album or story comes on its own card.</p>
+</div><div class="vs-row" style="display: grid; grid-template-columns: 1fr 1.4fr 1.4fr; gap: 0 24px; padding: 20px 0; border-top: 2px solid #DCE5FA">
+<h3 style="margin: 0; font-weight: 800; font-size: 18px; line-height: 1.3">Sign-up</h3>
+<p style="margin: 0; display: flex; gap: 10px; color: #14224A"><span class="vs-label">Little Ears</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F5A3A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>None. No account, no email address.</span></p>
+<p style="margin: 0; color: #4A5A85"><span class="vs-label">Yoto</span>A Yoto account for the app and uploads.</p>
+</div>
+</div>
+<p style="margin: 0; font-size: 14px; color: #6B7899">Yoto prices are US list prices on yotoplay.com for the 4th Gen Yoto Player and Yoto Mini and a single Make Your Own card, December 2026. Yoto is a trademark of Yoto Limited. Little Ears isn't affiliated with or endorsed by Yoto.</p>
+</section>
+
 <section id="kiosk" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 32px">
 <div style="max-width: 760px; display: flex; flex-direction: column; gap: 12px">
 <h2 class="h2" style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 48px; line-height: 1.05">Turn an old Android phone into a kids' music player.</h2>
@@ -434,6 +480,10 @@ summary{list-style-position:outside}
 <details style="border-radius: 20px; background: #FFFFFF; padding: 18px 22px">
 <summary style="font-weight: 800; font-size: 19px; cursor: pointer">What's the best app to turn an old Android phone into a kids' music player?</summary>
 <p style="margin: 10px 0 0; color: #4A5A85">Little Ears is built for exactly that. Install it on any phone running Android 8 or newer, add songs and stories, and turn on screen pinning so the phone stays in the app. For a phone that only ever runs Little Ears, kiosk setup locks it to the app with one QR code.</p>
+</details>
+<details style="border-radius: 20px; background: #FFFFFF; padding: 18px 22px">
+<summary style="font-weight: 800; font-size: 19px; cursor: pointer">How is Little Ears different from a Yoto player?</summary>
+<p style="margin: 10px 0 0; color: #4A5A85">Little Ears is an app, not a device. It runs on an Android phone you already have, so there's no player to buy, and it plays the music and audiobooks already on the phone or from a Jellyfin server without making cards. The app is free, needs no account, and comes with a free starter bundle of songs and stories.</p>
 </details>
 <details style="border-radius: 20px; background: #FFFFFF; padding: 18px 22px">
 <summary style="font-weight: 800; font-size: 19px; cursor: pointer">Is Little Ears safe for toddlers?</summary>
