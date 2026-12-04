@@ -25,13 +25,31 @@ img{max-width:100%}
 summary{list-style-position:outside}
 @media (max-width: 640px) {
   .nav-links{display:none !important}
-  .nav{column-gap:12px !important}
+  .nav{column-gap:12px !important;padding:12px 16px !important;flex-wrap:nowrap !important}
+  .nav > a:first-child span{font-size:24px !important}
+  .nav > a:first-child img{width:38px !important;height:38px !important}
+  .nav > a:last-child{flex:none;min-height:44px !important;padding:0 16px !important;font-size:15px !important}
   .bundle-cover{width:84px !important;height:84px !important}
-  .h1{font-size:42px !important}
+  .h1{font-size:36px !important}
   .h2{font-size:34px !important}
   .two-col{grid-template-columns:1fr !important}
-  .hero-back{display:none !important}
-  .hero-phones > div{width:240px !important}
+  /* Hero, option C: badge, headline, three fanned phones, button, checks; the long paragraph below the fold */
+  .top{overflow-x:clip}
+  .hero{flex-direction:column !important;flex-wrap:nowrap !important;align-items:stretch !important;gap:16px !important;padding:12px 16px 56px !important}
+  .hero-text{display:contents !important}
+  .hero-badge{order:1;align-self:center !important;color:#FFFFFF}
+  .hero .h1{order:2;text-align:center;color:#FFFFFF}
+  .hero-phones{order:3;position:relative;display:block !important;flex:none !important;height:384px;margin:8px -16px 0}
+  .hero-phones > div{position:absolute;margin:0 !important;padding:8px !important;border-radius:34px !important}
+  .hero-phones img{border-radius:26px !important}
+  .hero-front{width:200px !important;left:50%;top:0;transform:translateX(-50%);z-index:2;box-shadow:0 20px 40px rgba(10,20,60,.4)}
+  .hero-back{width:168px !important;left:-18px;top:46px;transform:rotate(-9deg) !important}
+  .hero-right{display:block !important;width:168px !important;right:-18px;top:46px;transform:rotate(9deg)}
+  .hero-ctas{order:4}
+  .hero-ctas > a:first-child{flex:1;justify-content:center}
+  .hero-more{display:none !important}
+  .hero-checks{order:5;justify-content:center;gap:8px 16px !important;font-size:14px !important;color:#FFFFFF}
+  .hero-lede{order:6;margin-top:20px !important;font-size:18px !important;color:#E3EBFF}
   .pair > div{width:46% !important}
 }
 </style>
@@ -185,7 +203,7 @@ summary{list-style-position:outside}
 <body>
 <div style="min-height: 100vh; background: #EEF3FF; color: #14224A; font-family: 'Nunito', system-ui, sans-serif; font-weight: 600; font-size: 18px; line-height: 1.5">
 
-<header style="background: #2459E0">
+<header class="top" style="background: #2459E0">
 <nav class="nav" aria-label="Main" style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px">
 <a href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #FFFFFF; margin-right: auto">
 <img src="/img/mark.svg" alt="" width="44" height="44" style="width: 44px; height: 44px; border-radius: 12px">
@@ -201,16 +219,16 @@ summary{list-style-position:outside}
 <a href="#get" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 24px; background: #FFFFFF; color: #14224A; font-weight: 800; font-size: 16px; text-decoration: none">Get Little Ears</a>
 </nav>
 
-<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 88px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
-<div style="flex: 1 1 460px; min-width: 0; color: #FFFFFF; display: flex; flex-direction: column; gap: 22px">
-<p style="margin: 0; display: inline-flex; align-self: flex-start; padding: 6px 14px; border-radius: 16px; background: rgba(255,255,255,0.16); font-weight: 800; font-size: 15px">For little ones from newborn to 8</p>
+<section id="top" class="hero" style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 88px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div class="hero-text" style="flex: 1 1 460px; min-width: 0; color: #FFFFFF; display: flex; flex-direction: column; gap: 22px">
+<p class="hero-badge" style="margin: 0; display: inline-flex; align-self: flex-start; padding: 6px 14px; border-radius: 16px; background: rgba(255,255,255,0.16); font-weight: 800; font-size: 15px">For little ones from newborn to 8</p>
 <h1 style="margin: 0; font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; font-size: 64px; line-height: 1.02" class="h1">Music and stories little ears can play on their own.</h1>
-<p style="margin: 0; font-size: 21px; line-height: 1.5; max-width: 34em; color: #E3EBFF">Little Ears is an Android app that turns any phone, even an old one, into a simple music, audiobook and sleep-sound player for children from newborn to age 8. Kids tap big, bright buttons. Grown-ups choose what's on it, cap the volume and lock it down. No ads, no accounts, and it works offline.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<p class="hero-lede" style="margin: 0; font-size: 21px; line-height: 1.5; max-width: 34em; color: #E3EBFF">Little Ears is an Android app that turns any phone, even an old one, into a simple music, audiobook and sleep-sound player for children from newborn to age 8. Kids tap big, bright buttons. Grown-ups choose what's on it, cap the volume and lock it down. No ads, no accounts, and it works offline.</p>
+<div class="hero-ctas" style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="#get" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 28px; border-radius: 28px; background: #FF9A2E; color: #14224A; font-weight: 800; font-size: 18px; text-decoration: none">Coming soon to Google Play</a>
-<a href="#how" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 28px; border-radius: 28px; border: 2px solid rgba(255,255,255,0.7); color: #FFFFFF; font-weight: 800; font-size: 18px; text-decoration: none">See how it works</a>
+<a class="hero-more" href="#how" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 28px; border-radius: 28px; border: 2px solid rgba(255,255,255,0.7); color: #FFFFFF; font-weight: 800; font-size: 18px; text-decoration: none">See how it works</a>
 </div>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px 24px; font-weight: 800; font-size: 16px">
+<ul class="hero-checks" style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px 24px; font-weight: 800; font-size: 16px">
 <li style="display: flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFD39A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No ads</li>
 <li style="display: flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFD39A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No accounts</li>
 <li style="display: flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFD39A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Works without the internet</li>
@@ -220,8 +238,11 @@ summary{list-style-position:outside}
 <div class="hero-back" style="width: 250px; flex: none; padding: 10px; border-radius: 40px; background: #14224A; transform: rotate(-4deg) translateY(16px); margin-right: -34px">
 <img src="/img/screen-music_playing.jpg" alt="A song playing in Little Ears" style="display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 30px">
 </div>
-<div style="width: 280px; flex: none; padding: 10px; border-radius: 42px; background: #14224A; position: relative">
+<div class="hero-front" style="width: 280px; flex: none; padding: 10px; border-radius: 42px; background: #14224A; position: relative">
 <img src="/img/screen-home.jpg" alt="Little Ears home screen with Music, Stories and Sounds" style="display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 32px">
+</div>
+<div class="hero-right" style="display: none; padding: 10px; border-radius: 40px; background: #14224A">
+<img src="/img/screen-book.jpg" alt="A story's chapters in Little Ears" style="display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 30px">
 </div>
 </div>
 </section>
