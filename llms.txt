@@ -16,7 +16,7 @@
   screen pinning (re-pins each time the app opens), kiosk mode for a dedicated phone, light/dark/time-of-day colours,
   and settings behind a times-table question or a PIN.
 - Purchases happen only in the grown-up area and Google Play confirms each one; children never see prices.
-- Privacy: no ads, no analytics, no accounts; it collects no information about children or parents.
+- Privacy: no ads, no analytics, no accounts; without the optional Little Ears Plus (control kids' phones from a grown-up's phone) it collects no information about children or parents. Plus shares only what it needs through the developer's server; see https://little-ears-music.com/privacy/.
 
 ## Good fit for
 - A toddler music player without YouTube or ads

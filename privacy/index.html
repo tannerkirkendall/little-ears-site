@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Little Ears privacy policy</title>
-<meta name="description" content="Little Ears has no accounts, no ads, no analytics and no tracking. Everything you set up stays on your device.">
+<meta name="description" content="Little Ears has no ads, no analytics and no tracking. Without Little Ears Plus everything stays on your device; with Plus, a family's phones share what they need through our server.">
 <link rel="icon" href="/img/mark.svg" type="image/svg+xml">
 <link rel="icon" href="/img/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -16,80 +16,162 @@
 <main>
   <header class="top"><img src="/img/mark.svg" alt="" width="44" height="44"><a href="/">Little Ears</a></header>
   <h1>Little Ears privacy policy</h1>
-  <p class="note">Last updated: December 4, 2026</p>
-  <p>Little Ears is a music and story player for young children, set up and controlled by a parent or other grown-up.
-     This policy explains what the app does with information, and, at the end, what this website collects.</p>
-
-  <section class="card">
-    <h2>In short</h2>
-    <ul>
-      <li>The Little Ears app has <strong>no accounts, no ads, no analytics and no tracking</strong>.</li>
-      <li>Through the app, we (the developer) <strong>do not collect, receive or sell any personal information</strong>, from children or from grown-ups.</li>
-      <li>Everything you set up stays <strong>on your device</strong>.</li>
-      <li>Optional song and story bundles are bought <strong>through Google Play</strong>, by a grown-up. We never see payment details.</li>
-    </ul>
-  </section>
-
-  <section class="card">
-    <h2>What the app keeps on your device</h2>
-    <p>The app stores these only on the phone or tablet it's installed on:</p>
-    <ul>
-      <li>The music and stories you add, and how far your child got in each story.</li>
-      <li>Your settings: volume limit, bedtime timer, which sections are shown, and the grown-up PIN. The PIN is stored as
-          a one-way hash, not as the PIN itself.</li>
-      <li>How loud each track is, measured on the device for the "Even out volume" feature.</li>
-      <li>If you connect a Jellyfin server: its address, your user name and the sign-in token it gives the app.</li>
-      <li>The Little Ears shop's list of bundles and their cover pictures, so the shop can be shown without the internet.</li>
-      <li>The receipts Google Play gives the app for bundles you bought, so they keep working offline. They stay on the
-          phone and are replaced with Google Play's current list whenever the phone is online.</li>
-    </ul>
-    <p>The app's data is excluded from device backups. Uninstalling the app deletes all of it.</p>
-  </section>
-
-  <section class="card">
-    <h2>When the app uses the internet</h2>
-    <p>The app connects only to these places, and only to do what you asked:</p>
-    <ul>
-      <li><strong>The Little Ears shop.</strong> The app downloads the shop's list of bundles from our page on GitHub
-          Pages (<code>tannerkirkendall.github.io</code>), and the songs, stories, 30-second samples and pictures from our
-          media server (<code>media.little-ears-music.com</code>, run on Cloudflare). Samples are streamed and not saved.
-          Like any website, GitHub and Cloudflare can see your device's IP address; their privacy statements apply
-          (<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>,
-          <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>). We don't keep logs of these downloads.</li>
-      <li><strong>Google Play purchases.</strong> When a grown-up buys a bundle, Google Play handles the purchase and
-          payment under <a href="https://policies.google.com/privacy">Google's privacy policy</a>. The app asks Google Play
-          which bundles your Google account owns, so it can unlock them and restore them on another phone. As the seller,
-          we can see Google's order record (which bundle, when, the price and the country), not your payment details.</li>
-      <li><strong>Your Jellyfin server, if you connect one.</strong> Your server address, user name and password (or Quick
-          Connect code) are sent only to the server you enter, to sign in and download your music and stories. They are
-          never sent to us.</li>
-      <li><strong>Google Play</strong>, which installs and updates the app under Google's terms.</li>
-    </ul>
-  </section>
-
-  <section class="card">
-    <h2>Permissions</h2>
-    <ul>
-      <li><strong>Music and audio on this device:</strong> only when a grown-up chooses "Import from this phone". Files
-          are played where they are or copied inside the app. Nothing is uploaded.</li>
-      <li><strong>Notifications:</strong> to show playback and download progress.</li>
-      <li><strong>Network access:</strong> for the connections listed above.</li>
-      <li><strong>Google Play billing:</strong> to buy bundles through Google Play.</li>
-    </ul>
-  </section>
-
-  <section class="card">
-    <h2>Children</h2>
-    <p>Little Ears is designed for children to use with a grown-up's supervision.</p>
-    <ul>
-      <li>We don't knowingly collect personal information from children.</li>
-      <li>Children can't see ads, chat or share anything in the app, and the kids' screens show no prices or shop.</li>
-      <li>The shop, settings, downloads and anything that leaves the kids' screens sit behind a grown-up check: a math
-          question or a PIN. Google Play can also ask for your password or fingerprint before any purchase.</li>
-    </ul>
-  </section>
-
-  <section class="card" id="website">
+  <p class="note">Last updated: December 8, 2026</p>
+<p>Little Ears is a music and story player for young children, set up and controlled by a parent or other grown-up.
+This policy explains what the app does with information, and, at the end, what this website collects.</p>
+<section class="card">
+<h2>In short</h2>
+<ul>
+<li>The Little Ears app has <strong>no ads, no analytics and no tracking</strong>, and no accounts with names, emails
+or passwords.</li>
+<li><strong>Without Little Ears Plus</strong>, we (the developer) <strong>do not collect or receive any personal
+information</strong>, from children or from grown-ups. Everything you set up stays on your device.</li>
+<li><strong>With Little Ears Plus</strong>, a family's phones share information through our server, so a grown-up can
+see and control a kid's phone: the kids' first names, each phone's settings and status, what's on a kid's phone and
+what's playing. It's only for families who turn Plus on, and only for phones a grown-up has added. We never sell it
+or use it for ads, and you can delete it at any time. See <a href="#plus">Little Ears Plus</a> below.</li>
+<li>Optional song and story bundles are bought <strong>through Google Play</strong>, by a grown-up. We never see
+payment details.</li>
+</ul>
+</section>
+<section class="card">
+<h2>What the app keeps on your device</h2>
+<p>The app stores these on the phone or tablet it's installed on:</p>
+<ul>
+<li>The music and stories you add, and how far your child got in each story.</li>
+<li>Your settings: the loudest volume (for the speaker, headphones and each Bluetooth device the phone has played
+through), bedtime timer, which sections are shown, and the grown-up PIN. The PIN is stored as a one-way hash, not
+as the PIN itself.</li>
+<li>With Plus: whether the phone is a grown-up's phone or a kid's phone, and the first names of the kids you add.</li>
+<li>How loud each track is, measured on the device for the "Even out volume" feature.</li>
+<li>If you connect a Jellyfin server: its address, your user name and the sign-in token it gives the app.</li>
+<li>The Little Ears shop's list of bundles and their cover pictures, so the shop can be shown without the internet.</li>
+<li>The receipts Google Play gives the app for bundles you bought, so they keep working offline. They are replaced
+with Google Play's current list whenever the phone is online.</li>
+</ul>
+<p>The app's data is excluded from device backups. Uninstalling the app deletes everything on the phone. Plus data
+on our server is deleted as described under <a href="#plus-deleting">Keeping and deleting Plus data</a>.</p>
+</section>
+<section class="card" id="plus">
+<h2>Little Ears Plus</h2>
+<p>Plus lets a grown-up's phone show and control the kids' phones in the family: browse and play what's on a kid's
+phone, lock it, start bedtime, and change its settings. For that, the phones in the family share information
+through our server. Phones that aren't in a Plus family never contact it. Plus is free while we're testing it; a
+grown-up turns it on in the app's grown-up settings.</p>
+<h3>What we store</h3>
+<p><strong>About the family</strong></p>
+<ul>
+<li>Whether Plus is on and until when. When Plus is sold, a reference to the Google Play subscription that pays for
+it (a one-way hash of Google's purchase token, not the purchase itself).</li>
+<li>The family code other grown-ups use to join, stored as a one-way hash, until it expires.</li>
+</ul>
+<p><strong>About each child</strong> (typed by a grown-up)</p>
+<ul>
+<li>A first name or nickname, and a colour.</li>
+<li>Their Little Ears settings: the loudest volume for each output, including the names of Bluetooth headphones or
+speakers the phone has played through (never their hardware addresses), "Even out volume", which sections are
+shown, the clock and colours, and the grown-up lock (a PIN is stored only as a one-way hash).</li>
+</ul>
+<p><strong>About each phone in the family</strong></p>
+<ul>
+<li>Whether it's a grown-up's or a kid's phone, which child it belongs to, its name ("Mia's tablet"), the phone's
+model and the app version, and on a kid's phone the "pin when the app opens" setting and the time zone if a
+grown-up sets them.</li>
+<li>A security key the phone makes for itself, so only that phone can act as it, and a push-message token from
+Google so our server can wake the phone when a grown-up changes something.</li>
+</ul>
+<p><strong>From a kid's phone, while it's online</strong></p>
+<ul>
+<li>Whether it's online, or when it was last seen.</li>
+<li>Battery level and whether it's charging, whether Little Ears is locked or bedtime is running, the volume, and
+whether sound is coming from the speaker, headphones or a Bluetooth device (by its name).</li>
+<li>The list of music and stories on the phone: album, song, story and chapter titles and their lengths. This
+includes music you added yourself from your own files or your Jellyfin server.</li>
+<li>What's playing now (the title, how far in, playing or paused) and how far your child got in each story.</li>
+</ul>
+<p><strong>Instructions from a grown-up's phone</strong>, such as play, pause, lock or start bedtime. They're deleted
+once the kid's phone has carried them out, and ignored if they reach it too late.</p>
+<h3>What we don't collect</h3>
+<p>No location, contacts, photos, microphone or camera. (When a kid's phone is added, it can scan the code on the
+grown-up's screen with Google's code scanner; the app gets only the code, never a picture.) No audio files or cover pictures leave the phone. No listening
+history: "what's playing now" is replaced every time it changes, and only the latest value is kept. No advertising
+ID or hardware IDs. No names, emails or payment details of grown-ups.</p>
+<h3>Who can see it</h3>
+<ul>
+<li>The grown-ups' phones in your family can see and change everything above.</li>
+<li>A kid's phone sees only its own settings and the instructions sent to it.</li>
+<li>We can access the data on our server. We only look at it to keep the service working, to help when you ask us
+to, or when the law requires it. We don't sell it, share it with anyone else, or use it for ads or profiles.</li>
+</ul>
+<h3>Where it's kept</h3>
+<p>Plus runs on Google's Firebase (Firestore, Realtime Database, Cloud Functions and Cloud Messaging), which
+processes the data for us under <a href="https://firebase.google.com/support/privacy">Firebase's privacy and
+security terms</a>. The data is stored in the United States. It's encrypted on the way to and from the server and
+when stored. Like any server, Firebase sees the IP address of each phone that connects.</p>
+<p>When Plus is sold through Google Play, our server will ask Google Play about the purchase, and Google Play will
+tell our server when it renews, is cancelled or is refunded.</p>
+<h3 id="plus-deleting">Keeping and deleting Plus data</h3>
+<ul>
+<li><strong>Remove a kid's phone</strong> (on the grown-up's phone: Settings, Kids' phones, the phone, Stop looking
+after this phone): its library list, story progress and live status are deleted straight away.</li>
+<li><strong>Phones not seen for 90 days</strong> are removed the same way.</li>
+<li><strong>Delete your family</strong> (Settings, Little Ears Plus, Delete family): everything about the family is
+deleted straight away, and every phone carries on without Plus.</li>
+<li>If Plus ends, the family's data is kept so that turning Plus on again brings it back. Delete it any time as
+above, or email us and we'll delete it.</li>
+<li>You can also email us to see what's held about your family.</li>
+</ul>
+</section>
+<section class="card">
+<h2>When the app uses the internet</h2>
+<p>The app connects only to these places, and only to do what you asked:</p>
+<ul>
+<li><strong>The Little Ears shop.</strong> The app downloads the shop's list of bundles from our page on GitHub
+Pages (<code>tannerkirkendall.github.io</code>), and the songs, stories, 30-second samples and pictures from our
+media server (<code>media.little-ears-music.com</code>, run on Cloudflare). Samples are streamed and not saved.
+Like any website, GitHub and Cloudflare can see your device's IP address; their privacy statements apply
+(<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>,
+<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>). We don't keep logs of these downloads.</li>
+<li><strong>Little Ears Plus</strong>, only on phones in a Plus family: our server on Google Firebase, as
+described above.</li>
+<li><strong>Google Play purchases.</strong> When a grown-up buys a bundle, Google Play handles the purchase and
+payment under <a href="https://policies.google.com/privacy">Google's privacy policy</a>. The app asks Google Play
+which bundles your Google account owns, so it can unlock them and restore them on another phone. As the seller,
+we can see Google's order record (which bundle, when, the price and the country), not your payment details.</li>
+<li><strong>Your Jellyfin server, if you connect one.</strong> Your server address, user name and password (or Quick
+Connect code) are sent only to the server you enter, to sign in and download your music and stories. They are
+never sent to us.</li>
+<li><strong>Google Play</strong>, which installs and updates the app under Google's terms.</li>
+</ul>
+</section>
+<section class="card">
+<h2>Permissions</h2>
+<ul>
+<li><strong>Music and audio on this device:</strong> only when a grown-up chooses "Import from this phone". Files
+are played where they are or copied inside the app. The files themselves are never uploaded; with Plus, their
+titles and lengths are shared with the family's grown-up phones.</li>
+<li><strong>Notifications:</strong> to show playback and download progress.</li>
+<li><strong>Network access:</strong> for the connections listed above.</li>
+<li><strong>Google Play billing:</strong> to buy bundles through Google Play.</li>
+</ul>
+</section>
+<section class="card">
+<h2>Children</h2>
+<p>Little Ears is designed for children to use with a grown-up's supervision.</p>
+<ul>
+<li>Without Plus, we don't collect any personal information from children.</li>
+<li>With Plus, a kid's phone sends the information listed under <a href="#plus">Little Ears Plus</a>, and only after
+a grown-up has added it to the family. That takes a grown-up's phone in a Plus family and passing the grown-up
+check on the kid's phone. The information is used only to let the family's grown-ups see and control that
+phone.</li>
+<li>Parents can see what's held about each child in Settings, Kids' phones, stop any further collection by removing
+the phone, and delete everything as described above. Email us for anything else.</li>
+<li>Children can't see ads, chat or share anything in the app, and the kids' screens show no prices or shop.</li>
+<li>The shop, Plus, settings, downloads and anything that leaves the kids' screens sit behind a grown-up check: a math
+question or a PIN. Google Play can also ask for your password or fingerprint before any purchase.</li>
+</ul>
+</section>
+<section class="card" id="website">
     <h2>This website</h2>
     <p>This website (little-ears-music.com), unlike the app, uses <strong>Google Analytics</strong> to see how people
        find and use it: which pages and sections are viewed, which links and buttons are clicked, how far pages are
@@ -107,7 +189,7 @@
   <section class="card">
     <h2>Changes and contact</h2>
     <p>If this policy changes, we'll update this page and the date at the top.</p>
-    <p>Questions? Email <a href="mailto:hello@little-ears-music.com">hello@little-ears-music.com</a>.</p>
+    <p>Questions, or a request to see or delete your family's data? Email <a href="mailto:hello@little-ears-music.com">hello@little-ears-music.com</a>.</p>
   </section>
   <footer><a href="/">Home</a><a href="/privacy/">Privacy policy</a><a href="/setup/">Kiosk phone setup</a><a href="mailto:hello@little-ears-music.com">hello@little-ears-music.com</a></footer>
 </main>
