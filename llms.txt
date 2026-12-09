@@ -6,7 +6,7 @@
 
 ## Key facts
 - Platform: Android phones and tablets, Android 8 or newer. Not available for iPhone.
-- Price: free to download. Optional song and story bundles are one-time purchases; the Nursery Classics starter bundle is free. No subscription.
+- Price: free to download. Optional song and story bundles are one-time purchases; the Nursery Classics starter bundle is free. Little Ears Plus (optional) is free while in testing.
 - Ages: newborn to 8, set up by a parent or caregiver.
 - Works offline: everything plays in airplane mode once it's on the phone.
 - Audio sources: music and audiobooks already on the phone, a Jellyfin media server, and bundles from the Little Ears shop.
@@ -15,6 +15,11 @@
 - Parental controls: volume limit, even out volume, bedtime timer that pauses and locks the app, one-tap lock,
   screen pinning (re-pins each time the app opens), kiosk mode for a dedicated phone, light/dark/time-of-day colours,
   and settings behind a times-table question or a PIN.
+- Little Ears Plus (optional): links a grown-up's phone to each child's phone. From your phone: see and change what's
+  playing, change the volume (never past the per-speaker/headphone limit you set), lock the phone or start a bedtime timer
+  (offline phones get it when they're back), manage each phone's library (hide, remove, add bundles or albums from its
+  Jellyfin server), send albums or files from your phone (directly over home Wi-Fi, or through the developer's server,
+  deleted once delivered), invite another grown-up. Phones join with a code; no email or password.
 - Purchases happen only in the grown-up area and Google Play confirms each one; children never see prices.
 - Privacy: no ads, no analytics, no accounts; without the optional Little Ears Plus (control kids' phones from a grown-up's phone) it collects no information about children or parents. Plus shares only what it needs through the developer's server; see https://little-ears-music.com/privacy/.
 
