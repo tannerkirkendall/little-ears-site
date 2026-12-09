@@ -16,7 +16,7 @@
 <main>
   <header class="top"><img src="/img/mark.svg" alt="" width="44" height="44"><a href="/">Little Ears</a></header>
   <h1>Little Ears privacy policy</h1>
-  <p class="note">Last updated: December 8, 2026</p>
+  <p class="note">Last updated: December 9, 2026</p>
 <p>Little Ears is a music and story player for young children, set up and controlled by a parent or other grown-up.
 This policy explains what the app does with information, and, at the end, what this website collects.</p>
 <section class="card">
@@ -55,7 +55,7 @@ on our server is deleted as described under <a href="#plus-deleting">Keeping and
 <section class="card" id="plus">
 <h2>Little Ears Plus</h2>
 <p>Plus lets a grown-up's phone show and control the kids' phones in the family: browse and play what's on a kid's
-phone, lock it, start bedtime, and change its settings. For that, the phones in the family share information
+phone, lock it, start bedtime, change its settings, and add, hide or remove its music and stories. For that, the phones in the family share information
 through our server. Phones that aren't in a Plus family never contact it. Plus is free while we're testing it; a
 grown-up turns it on in the app's grown-up settings.</p>
 <h3>What we store</h3>
@@ -70,13 +70,15 @@ it (a one-way hash of Google's purchase token, not the purchase itself).</li>
 <li>A first name or nickname, and a colour.</li>
 <li>Their Little Ears settings: the loudest volume for each output, including the names of Bluetooth headphones or
 speakers the phone has played through (never their hardware addresses), "Even out volume", which sections are
-shown, the clock and colours, and the grown-up lock (a PIN is stored only as a one-way hash).</li>
+shown, the clock and colours, the grown-up lock (a PIN is stored only as a one-way hash), and which albums and
+stories a grown-up has hidden from them.</li>
 </ul>
 <p><strong>About each phone in the family</strong></p>
 <ul>
 <li>Whether it's a grown-up's or a kid's phone, which child it belongs to, its name ("Mia's tablet"), the phone's
 model and the app version, and on a kid's phone the "pin when the app opens" setting and the time zone if a
-grown-up sets them.</li>
+grown-up sets them. If a kid's phone is signed in to a Jellyfin server: the server's address and name and the
+Jellyfin user name (never its password or sign-in token).</li>
 <li>A security key the phone makes for itself, so only that phone can act as it, and a push-message token from
 Google so our server can wake the phone when a grown-up changes something.</li>
 </ul>
@@ -85,15 +87,27 @@ Google so our server can wake the phone when a grown-up changes something.</li>
 <li>Whether it's online, or when it was last seen.</li>
 <li>Battery level and whether it's charging, whether Little Ears is locked or bedtime is running, the volume, and
 whether sound is coming from the speaker, headphones or a Bluetooth device (by its name).</li>
-<li>The list of music and stories on the phone: album, song, story and chapter titles and their lengths. This
+<li>The list of music and stories on the phone: album, song, story and chapter titles and their lengths, where each
+came from (Little Ears, Jellyfin, the phone's own files, or sent from a grown-up's phone) and its size. This
 includes music you added yourself from your own files or your Jellyfin server.</li>
+<li>How much storage the library uses and how much is free, and the titles it's downloading right now.</li>
+<li>When a grown-up browses a kid's Jellyfin server from their phone: the list of albums and audiobooks on that
+server (titles and number of tracks). It's replaced each time a grown-up looks.</li>
 <li>What's playing now (the title, how far in, playing or paused) and how far your child got in each story.</li>
 </ul>
-<p><strong>Instructions from a grown-up's phone</strong>, such as play, pause, lock or start bedtime. They're deleted
-once the kid's phone has carried them out, and ignored if they reach it too late.</p>
+<p><strong>Instructions from a grown-up's phone</strong>, such as play, pause, lock, start bedtime, download or
+remove an album. They're deleted once the kid's phone has carried them out, ignored if they reach it too late, and
+deleted by our server within a day of expiring if the phone never picks them up. If a grown-up signs a kid's phone in
+to Jellyfin by typing a user name and password, those travel the same way: encrypted, read once by the kid's phone,
+then deleted.</p>
+<p><strong>Music and stories a grown-up sends to a kid's phone.</strong> When both phones are on the same Wi-Fi, the
+files go straight from one phone to the other and never reach our server. Otherwise they're uploaded to our server,
+encrypted on the way and when stored, and deleted as soon as the kid's phone has them, and in any case within 7
+days. Only phones in your family can fetch them.</p>
 <h3>What we don't collect</h3>
 <p>No location, contacts, photos, microphone or camera. (When a kid's phone is added, it can scan the code on the
-grown-up's screen with Google's code scanner; the app gets only the code, never a picture.) No audio files or cover pictures leave the phone. No listening
+grown-up's screen with Google's code scanner; the app gets only the code, never a picture.) No audio files or cover
+pictures leave the phone, except files a grown-up chooses to send to a kid's phone as described above. No listening
 history: "what's playing now" is replaced every time it changes, and only the latest value is kept. No advertising
 ID or hardware IDs. No names, emails or payment details of grown-ups.</p>
 <h3>Who can see it</h3>
@@ -104,7 +118,7 @@ ID or hardware IDs. No names, emails or payment details of grown-ups.</p>
 to, or when the law requires it. We don't sell it, share it with anyone else, or use it for ads or profiles.</li>
 </ul>
 <h3>Where it's kept</h3>
-<p>Plus runs on Google's Firebase (Firestore, Realtime Database, Cloud Functions and Cloud Messaging), which
+<p>Plus runs on Google's Firebase (Firestore, Realtime Database, Cloud Storage, Cloud Functions and Cloud Messaging), which
 processes the data for us under <a href="https://firebase.google.com/support/privacy">Firebase's privacy and
 security terms</a>. The data is stored in the United States. It's encrypted on the way to and from the server and
 when stored. Like any server, Firebase sees the IP address of each phone that connects.</p>
@@ -140,7 +154,9 @@ which bundles your Google account owns, so it can unlock them and restore them o
 we can see Google's order record (which bundle, when, the price and the country), not your payment details.</li>
 <li><strong>Your Jellyfin server, if you connect one.</strong> Your server address, user name and password (or Quick
 Connect code) are sent only to the server you enter, to sign in and download your music and stories. They are
-never sent to us.</li>
+never sent to us, with one exception: with Plus, a grown-up can sign a kid's phone in from their own phone. With
+Quick Connect no password is sent; if they type a user name and password instead, those pass through our server
+once to reach the kid's phone, as described under <a href="#plus">Little Ears Plus</a>.</li>
 <li><strong>Google Play</strong>, which installs and updates the app under Google's terms.</li>
 </ul>
 </section>
@@ -148,8 +164,8 @@ never sent to us.</li>
 <h2>Permissions</h2>
 <ul>
 <li><strong>Music and audio on this device:</strong> only when a grown-up chooses "Import from this phone". Files
-are played where they are or copied inside the app. The files themselves are never uploaded; with Plus, their
-titles and lengths are shared with the family's grown-up phones.</li>
+are played where they are or copied inside the app. The files themselves are never uploaded unless a grown-up sends
+them to a kid's phone; with Plus, their titles and lengths are shared with the family's grown-up phones.</li>
 <li><strong>Notifications:</strong> to show playback and download progress.</li>
 <li><strong>Network access:</strong> for the connections listed above.</li>
 <li><strong>Google Play billing:</strong> to buy bundles through Google Play.</li>
